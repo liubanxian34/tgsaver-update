@@ -1,8 +1,8 @@
 {
-  "version": "2.6.2",
-  "code": 125,
-  "tag": "coex-yiciyuan-2.6.2",
-  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.6.2/zero-yiciyuan.apk",
-  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.6.2",
-  "notes": "这一版重点是查清 2.6.1 装完闪退的原因：\n1. 启动时自动回溯上次崩溃：读系统 crash 日志（含 native 崩溃、进程被杀），写进运行日志，并另存一份到 手机存储/Download/零号日志/crash-last.txt，用文件管理器就能取；\n2. 清掉 apktool 的增量编译缓存，全量重打了一次，排除缓存污染；\n3. 书架操作面板去掉了一处跨类读取私有字段（会触发运行期 IllegalAccessError，导致面板静默不生效），标题改为固定文字；\n4. 更新下载改存到应用私有目录，避免公共目录写入被系统拒绝。\n如果这版还是装完就退，请把 Download/零号日志/crash-last.txt 发我，里面会有上次退出的真实堆栈。"
+  "version": "2.8.25",
+  "code": 168,
+  "tag": "coex-yiciyuan-2.8.25",
+  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.25/zero-yiciyuan.apk",
+  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.25",
+  "notes": "1. 阅读缓存改成共用目录：Download/异次元/httpCache/，旧版看过的章节在共存版里直接读本地缓存，不再重新下载（已把旧版的 51MB 缓存迁过去）；\n2. 书架长按面板新增「刷新目录」，只刷新这一本书的目录，完成后提示共 N 章并自动关闭面板。"
 }
