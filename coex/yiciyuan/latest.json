@@ -1,8 +1,8 @@
 {
-  "version": "2.8.27",
-  "code": 170,
-  "tag": "coex-yiciyuan-2.8.27",
-  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.27/zero-yiciyuan.apk",
-  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.27",
-  "notes": "1. 修复「检查到新版本但点更新提示下载地址空了」的问题：下载地址非空判断写反了，现在点「更新」会正常跳到下载；提示文案同步改成“点击更新后跳到下载，完成后点安装即可”。"
+  "version": "2.8.28",
+  "code": 171,
+  "tag": "coex-yiciyuan-2.8.28",
+  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.28/zero-yiciyuan.apk",
+  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.28",
+  "notes": "1. 修复内网传输点「发送」弹窗直接消失、不出现选书列表的问题（取书名调用了不存在的方法）；2. 顺带修好选书/选内容时的「至少选一项」判断，之前不勾也会继续走。"
 }
