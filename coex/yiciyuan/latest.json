@@ -1,8 +1,8 @@
 {
-  "version": "2.8.29",
-  "code": 172,
-  "tag": "coex-yiciyuan-2.8.29",
-  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.29/zero-yiciyuan.apk",
-  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.29",
-  "notes": "长按书架菜单再收一版：行高 46dp→42dp，滚动区改成按内容实际高度自适应（上限屏幕 50%），不再固定占半屏，小米 14 这类长屏手机也能完整看到「新增书架」；内容超出时整列可上下滑。"
+  "version": "2.8.30",
+  "code": 173,
+  "tag": "coex-yiciyuan-2.8.30",
+  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.30/zero-yiciyuan.apk",
+  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.30",
+  "notes": "内网传输新增「导出缓存」：选要带的书 → 勾书源/书架/缓存 → 打成一个 zip 存到 Download/异次元（文件名带日期），可直接用文件管理器传到另一台手机，在「导入缓存」里选它还原。弹窗按钮改为 发送 / 接收 / 导入缓存 / 导出缓存 四个并排。"
 }
