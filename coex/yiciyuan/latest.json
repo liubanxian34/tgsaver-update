@@ -4,5 +4,5 @@
   "tag": "coex-yiciyuan-2.8.33",
   "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.33/zero-yiciyuan.apk",
   "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.33",
-  "notes": "临时测速验证包（测完会回滚）"
+  "notes": "检查更新改成 App 内完成：点版本号先检测、有新版弹窗，点「更新」自动测速选最快线路下载，带进度百分比，下完直接调起安装；线路太慢或卡住会自动换线重试"
 }
