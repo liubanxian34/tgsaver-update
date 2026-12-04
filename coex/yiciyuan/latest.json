@@ -1,8 +1,8 @@
 {
-  "version": "2.8.31",
-  "code": 174,
-  "tag": "coex-yiciyuan-2.8.31",
-  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.31/zero-yiciyuan.apk",
-  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.31",
-  "notes": "1.修复长按书籍「刷新目录」：不用打开书就能在书架直接刷单本目录\n2.修复「内网传输」点不开、点发送不出选书列表\n3.导出缓存可用：选书+全部书源+选中缓存打包 zip，导入缓存能恢复\n4.所有操作都写进运行日志（首页点击/选书/打包/导入/刷新目录等），点左侧「同步运行日志」即可回传"
+  "version": "2.8.32",
+  "code": 175,
+  "tag": "coex-yiciyuan-2.8.32",
+  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.32/zero-yiciyuan.apk",
+  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.32",
+  "notes": "1.检查更新改为 App 内流程：点一下先检测版本，有新版本弹窗显示更新说明，点「更新」自动并发测速（直连/gh-proxy/ghfast/ghproxy/llkk 等线路）挑最快的一条下载，不再跳浏览器\n2.下载过程有进度弹窗（百分比、已下/总大小），可点「后台下载」收起，完成后自动弹安装\n3.测速与下载结果写进运行日志"
 }
