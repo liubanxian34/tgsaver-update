@@ -1,8 +1,8 @@
 {
-  "version": "2.8.32",
-  "code": 175,
-  "tag": "coex-yiciyuan-2.8.32",
-  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.32/zero-yiciyuan.apk",
-  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.32",
-  "notes": "1.检查更新改为 App 内流程：点一下先检测版本，有新版本弹窗显示更新说明，点「更新」自动并发测速（直连/gh-proxy/ghfast/ghproxy/llkk 等线路）挑最快的一条下载，不再跳浏览器\n2.下载过程有进度弹窗（百分比、已下/总大小），可点「后台下载」收起，完成后自动弹安装\n3.测速与下载结果写进运行日志"
+  "version": "2.8.33",
+  "code": 176,
+  "tag": "coex-yiciyuan-2.8.33",
+  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.33/zero-yiciyuan.apk",
+  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.33",
+  "notes": "临时测速验证包（测完会回滚）"
 }
