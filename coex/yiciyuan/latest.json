@@ -1,8 +1,8 @@
 {
-  "version": "2.8.30",
-  "code": 173,
-  "tag": "coex-yiciyuan-2.8.30",
-  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.30/zero-yiciyuan.apk",
-  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.30",
-  "notes": "内网传输新增「导出缓存」：选要带的书 → 勾书源/书架/缓存 → 打成一个 zip 存到 Download/异次元（文件名带日期），可直接用文件管理器传到另一台手机，在「导入缓存」里选它还原。弹窗按钮改为 发送 / 接收 / 导入缓存 / 导出缓存 四个并排。"
+  "version": "2.8.31",
+  "code": 174,
+  "tag": "coex-yiciyuan-2.8.31",
+  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.31/zero-yiciyuan.apk",
+  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.31",
+  "notes": "1.修复长按书籍「刷新目录」：不用打开书就能在书架直接刷单本目录\n2.修复「内网传输」点不开、点发送不出选书列表\n3.导出缓存可用：选书+全部书源+选中缓存打包 zip，导入缓存能恢复\n4.所有操作都写进运行日志（首页点击/选书/打包/导入/刷新目录等），点左侧「同步运行日志」即可回传"
 }
