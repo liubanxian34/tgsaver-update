@@ -1,8 +1,8 @@
 {
-  "version": "2.8.34",
-  "code": 177,
-  "tag": "coex-yiciyuan-2.8.34",
-  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.34/zero-yiciyuan.apk",
-  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.34",
-  "notes": "导出缓存改后台进度条，文件存到 Download/异次元（自动建目录）；导出不再压缩、缓冲加大，速度大幅提升；导入/导出完成都有弹窗提示；运行日志带书名，能看到刷新了哪本书、更新成功多少章"
+  "version": "2.8.35",
+  "code": 178,
+  "tag": "coex-yiciyuan-2.8.35",
+  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.35/zero-yiciyuan.apk",
+  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.35",
+  "notes": "修复书架长按「新增书架」点了没反应；修复发送/导出缓存选书时选中的反而被跳过（选一本却打包了其余所有书）的问题；修复书架右上角+误报书架为空"
 }
