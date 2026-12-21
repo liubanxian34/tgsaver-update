@@ -1,8 +1,8 @@
 {
-  "version": "2.8.35",
-  "code": 178,
-  "tag": "coex-yiciyuan-2.8.35",
-  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.35/zero-yiciyuan.apk",
-  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.35",
-  "notes": "修复书架长按「新增书架」点了没反应；修复发送/导出缓存选书时选中的反而被跳过（选一本却打包了其余所有书）的问题；修复书架右上角+误报书架为空"
+  "version": "2.8.36",
+  "code": 179,
+  "tag": "coex-yiciyuan-2.8.36",
+  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.36/zero-yiciyuan.apk",
+  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.36",
+  "notes": "「文件路径」页新增「导出缓存路径」「日志文件保存路径」两行，并且全部路径行都可点击自由选目录、可一键恢复默认；后台导入/导出/内网收发任务现在会在通知栏显示进度通知，完成后通知自动收起"
 }
