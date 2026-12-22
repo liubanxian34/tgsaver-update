@@ -1,8 +1,8 @@
 {
-  "version": "2.8.37",
-  "code": 180,
-  "tag": "coex-yiciyuan-2.8.37",
-  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.37/zero-yiciyuan.apk",
-  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.37",
-  "notes": "修复导出缓存：选书用了正确的书名（之前取成链接导致匹配不到缓存目录，或打包成别的书），并把选书判断由「不等于」纠正为「等于」；导出/导入目录恢复为应用真实缓存根目录。文件路径页：修复其它路径行点击无反应/新增行不显示的问题，只保留「漫画下载路径」原来的存储位置选择；页面底部新增「恢复默认路径」按钮；重置全部路径会还原 App 历史默认值。"
+  "version": "2.8.38",
+  "code": 181,
+  "tag": "coex-yiciyuan-2.8.38",
+  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.38/zero-yiciyuan.apk",
+  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.38",
+  "notes": "内网传输：发送/导出缓存选书时新增「全选」勾选框，可一键全选、再点取消全不选"
 }
