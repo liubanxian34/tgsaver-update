@@ -1,8 +1,8 @@
 {
-  "version": "2.8.45",
-  "code": 188,
-  "tag": "coex-yiciyuan-2.8.45",
-  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.45/zero-yiciyuan.apk",
-  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.45",
-  "notes": "导入缓存改为文件夹浏览自由选包且不再显示已导入过的包；下载详情页长按底部新增「继续下载」按钮可断点续传；接收页面预填对方 IP 前三段（192.168.1.x）"
+  "version": "2.8.46",
+  "code": 189,
+  "tag": "coex-yiciyuan-2.8.46",
+  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.46/zero-yiciyuan.apk",
+  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.46",
+  "notes": "1. 修复同步原版数据后点书架书籍没反应：点书时自动自检（书架/信息/目录），缺目录或信息会自动用原版备份重补并纠正异常字段，同时写排查日志。2. 「打开软件自动进入漫画阅读」开关补到了设置-漫画设置页（「点击书架跳转至详情界面」那一行下面），和设置根页的开关同步生效。"
 }
