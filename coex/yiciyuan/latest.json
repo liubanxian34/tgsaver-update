@@ -1,8 +1,8 @@
 {
-  "version": "2.8.47",
-  "code": 190,
-  "tag": "coex-yiciyuan-2.8.47",
-  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.47/zero-yiciyuan.apk",
-  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.47",
-  "notes": "修复导入缓存看不到文件夹：改用系统文件选择器直接挑 zip（无需任何存储权限，不受系统分区存储限制），选完自动复制并导入，书架与缓存一起恢复。"
+  "version": "2.8.48",
+  "code": 191,
+  "tag": "coex-yiciyuan-2.8.48",
+  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.48/zero-yiciyuan.apk",
+  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.48",
+  "notes": "书架长按漫画菜单新增「清除漫画缓存」：一键清掉这本书的本地已下载缓存文件，并同步清除下载任务、章节下载标记和图片缓存记录，「下载」页已完成下载的蓝色标记随之消失。"
 }
