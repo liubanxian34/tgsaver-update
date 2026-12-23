@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 21:33",
+  "updated": "2026-12-23 23:10",
   "apps": [
     {
       "key": "zero",
@@ -30,12 +30,12 @@
       "name": "零号异次元",
       "desc": "漫画阅读器 · 书架管理 · 缓存互传",
       "pkg": "com.wsw.cospa.zero",
-      "version": "2.8.46",
-      "code": 189,
-      "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.46/zero-yiciyuan.apk",
+      "version": "2.8.47",
+      "code": 190,
+      "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.47/zero-yiciyuan.apk",
       "size": 22123660,
-      "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.46",
-      "notes": "1. 修复同步原版数据后点书架书籍没反应：点书时自动自检（书架/信息/目录），缺目录或信息会自动用原版备份重补并纠正异常字段，同时写排查日志。2. 「打开软件自动进入漫画阅读」开关补到了设置-漫画设置页（「点击书架跳转至详情界面」那一行下面），和设置根页的开关同步生效。"
+      "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.47",
+      "notes": "修复导入缓存看不到文件夹：改用系统文件选择器直接挑 zip（无需任何存储权限，不受系统分区存储限制），选完自动复制并导入，书架与缓存一起恢复。"
     },
     {
       "key": "mt",
