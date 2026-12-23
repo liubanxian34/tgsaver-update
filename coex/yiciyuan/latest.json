@@ -1,8 +1,8 @@
 {
-  "version": "2.8.39",
-  "code": 182,
-  "tag": "coex-yiciyuan-2.8.39",
-  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.39/zero-yiciyuan.apk",
-  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.39",
-  "notes": "修 2.8.38 选书弹窗「单本勾选不生效」：书籍行下标越界判断写反，导致单独勾书不记录，点「下一步」总提示至少选一本书（与是否只有部分章节无关）；同时同步勾选数组，避免全选/全不选后勾选状态错乱"
+  "version": "2.8.40",
+  "code": 183,
+  "tag": "coex-yiciyuan-2.8.40",
+  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.40/zero-yiciyuan.apk",
+  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.40",
+  "notes": "设置页新增「打开软件自动进入漫画阅读」开关：开启后打开软件直接进入上次阅读的漫画（接着上次的章节继续看），不用再在书架里选漫画；默认关闭。"
 }
