@@ -1,8 +1,8 @@
 {
-  "version": "2.8.48",
-  "code": 191,
-  "tag": "coex-yiciyuan-2.8.48",
-  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.48/zero-yiciyuan.apk",
-  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.48",
-  "notes": "书架长按漫画菜单新增「清除漫画缓存」：一键清掉这本书的本地已下载缓存文件，并同步清除下载任务、章节下载标记和图片缓存记录，「下载」页已完成下载的蓝色标记随之消失。"
+  "version": "2.8.49",
+  "code": 192,
+  "tag": "coex-yiciyuan-2.8.49",
+  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.49/zero-yiciyuan.apk",
+  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.49",
+  "notes": "修复退出漫画再进入总是跳到最新章节的问题：现在会回到上次阅读的章节和页码（修掉点击自检逻辑里把阅读进度误改成最新章节的分支判断）"
 }
