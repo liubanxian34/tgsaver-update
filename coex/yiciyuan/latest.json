@@ -1,8 +1,8 @@
 {
-  "version": "2.8.50",
-  "code": 193,
-  "tag": "coex-yiciyuan-2.8.50",
-  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.50/zero-yiciyuan.apk",
-  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.50",
-  "notes": "书架右上角三道横杠改为书架菜单：管理、清空、切换视图、新增书架都收进这里，长按漫画菜单只保留单本相关的操作"
+  "version": "2.8.51",
+  "code": 194,
+  "tag": "coex-yiciyuan-2.8.51",
+  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.51/zero-yiciyuan.apk",
+  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.51",
+  "notes": "修复两个无反应问题：1.书架右上角三道横杠点开是书架操作菜单（管理/清空/切换视图/新增书架）且按钮响应已校准 2.内网传输的导入缓存点击后正常弹出系统文件选择器并可继续解包导入"
 }
