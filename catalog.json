@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 16:11",
+  "updated": "2026-12-23 16:44",
   "apps": [
     {
       "key": "zero",
@@ -30,12 +30,12 @@
       "name": "零号异次元",
       "desc": "漫画阅读器 · 书架管理 · 缓存互传",
       "pkg": "com.wsw.cospa.zero",
-      "version": "2.8.42",
-      "code": 185,
-      "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.42/zero-yiciyuan.apk",
+      "version": "2.8.43",
+      "code": 186,
+      "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.43/zero-yiciyuan.apk",
       "size": 22119564,
-      "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.42",
-      "notes": "修复书架管理底栏没变的问题：范畴内重新实现「全选 + 更多」（更多=从底栏上方弹出 删除/移动/导入缓存/导出缓存 4 个按钮），增加按文字兜底查找底栏与运行日志记录（「管理底栏 已改为 全选 + 更多」）"
+      "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.43",
+      "notes": "修复管理底栏没生效的根因（条件判断写反导致整段逻辑空跑）；新增书架后书架列表自动刷新出新建书架；打包/筛选/恢复章节目录等判断同步修正"
     },
     {
       "key": "mt",
