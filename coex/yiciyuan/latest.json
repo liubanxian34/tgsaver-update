@@ -1,8 +1,8 @@
 {
-  "version": "2.8.59",
-  "code": 202,
-  "tag": "coex-yiciyuan-2.8.59",
-  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.59/zero-yiciyuan.apk",
-  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.59",
-  "notes": "1.修复导入缓存后打开章节一直加载中：本地已有缓存内容时也优先使用已下载的本地图片；2.日志补充“离线：命中/没找到”与错误详情，便于定位"
+  "version": "2.8.60",
+  "code": 203,
+  "tag": "coex-yiciyuan-2.8.60",
+  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.60/zero-yiciyuan.apk",
+  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.60",
+  "notes": "版本回退：功能与界面回退到 2.8.52（保留 2.8.52 的下载按钮字号、菜单新增下载列表入口、推荐页记忆上次书源），版本号提升以便直接覆盖更新"
 }
