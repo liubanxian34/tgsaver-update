@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 17:42",
+  "updated": "2026-12-24 20:22",
   "apps": [
     {
       "key": "zero",
@@ -30,12 +30,12 @@
       "name": "零号异次元",
       "desc": "漫画阅读器 · 书架管理 · 缓存互传",
       "pkg": "com.wsw.cospa.zero",
-      "version": "2.8.58",
-      "code": 201,
-      "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.58/zero-yiciyuan.apk",
+      "version": "2.8.59",
+      "code": 202,
+      "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.59/zero-yiciyuan.apk",
       "size": 22131852,
-      "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.58",
-      "notes": "1.导入缓存后阅读时优先使用本地已下载的章节图片（download 目录），命中后不再请求旧域名；2.日志新增“离线：命中/未找到本地章节图片”记录"
+      "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.59",
+      "notes": "1.修复导入缓存后打开章节一直加载中：本地已有缓存内容时也优先使用已下载的本地图片；2.日志补充“离线：命中/没找到”与错误详情，便于定位"
     },
     {
       "key": "mt",
