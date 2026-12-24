@@ -1,8 +1,8 @@
 {
-  "version": "2.8.52",
-  "code": 195,
-  "tag": "coex-yiciyuan-2.8.52",
-  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.52/zero-yiciyuan.apk",
-  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.52",
-  "notes": "1.下载详情页底部「继续下载」字号与「全选/删除」一致 2.书架右上角三道横杠菜单新增「下载列表」，点击直接进入下载列表页 3.推荐页默认记住上次书源，不再每天随机换源"
+  "version": "2.8.53",
+  "code": 196,
+  "tag": "coex-yiciyuan-2.8.53",
+  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.53/zero-yiciyuan.apk",
+  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.53",
+  "notes": "修复导入缓存提示「没读到所选的缓存包」：改为直接读取所选 zip 原文件，不再整包复制到缓存目录（缓存包较大时空间不足会失败）；失败提示更明确"
 }
