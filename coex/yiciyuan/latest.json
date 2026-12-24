@@ -1,8 +1,8 @@
 {
-  "version": "2.8.54",
-  "code": 197,
-  "tag": "coex-yiciyuan-2.8.54",
-  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.54/zero-yiciyuan.apk",
-  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.54",
-  "notes": "修复 2.8.53 点击导入缓存选文件后闪退（asFile 空值跳转写反导致空 File 调 getAbsolutePath）"
+  "version": "2.8.55",
+  "code": 198,
+  "tag": "coex-yiciyuan-2.8.55",
+  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.55/zero-yiciyuan.apk",
+  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.55",
+  "notes": "修复导入缓存始终失败：openInputStream 判空写反（成功打开流反而跳失败）；asFile 路径解析的两个负数判断也写反；修日志同步的几处取反并更换失效 token"
 }
