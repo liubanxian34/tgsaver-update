@@ -1,8 +1,8 @@
 {
-  "version": "2.8.53",
-  "code": 196,
-  "tag": "coex-yiciyuan-2.8.53",
-  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.53/zero-yiciyuan.apk",
-  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.53",
-  "notes": "修复导入缓存提示「没读到所选的缓存包」：改为直接读取所选 zip 原文件，不再整包复制到缓存目录（缓存包较大时空间不足会失败）；失败提示更明确"
+  "version": "2.8.54",
+  "code": 197,
+  "tag": "coex-yiciyuan-2.8.54",
+  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.54/zero-yiciyuan.apk",
+  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.54",
+  "notes": "修复 2.8.53 点击导入缓存选文件后闪退（asFile 空值跳转写反导致空 File 调 getAbsolutePath）"
 }
