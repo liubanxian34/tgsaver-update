@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 15:29",
+  "updated": "2026-12-24 15:43",
   "apps": [
     {
       "key": "zero",
@@ -30,12 +30,12 @@
       "name": "零号异次元",
       "desc": "漫画阅读器 · 书架管理 · 缓存互传",
       "pkg": "com.wsw.cospa.zero",
-      "version": "2.8.54",
-      "code": 197,
-      "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.54/zero-yiciyuan.apk",
+      "version": "2.8.55",
+      "code": 198,
+      "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.55/zero-yiciyuan.apk",
       "size": 22127756,
-      "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.54",
-      "notes": "修复 2.8.53 点击导入缓存选文件后闪退（asFile 空值跳转写反导致空 File 调 getAbsolutePath）"
+      "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.55",
+      "notes": "修复导入缓存始终失败：openInputStream 判空写反（成功打开流反而跳失败）；asFile 路径解析的两个负数判断也写反；修日志同步的几处取反并更换失效 token"
     },
     {
       "key": "mt",
