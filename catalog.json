@@ -18,12 +18,12 @@
       "name": "零号阅读",
       "desc": "看书 · 书源 · 朗读（Legado 内核）",
       "pkg": "com.tgsaver.reader",
-      "version": "0.45",
-      "code": 45,
-      "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/v0.45-reader/zero-reader.apk",
-      "size": 24346180,
-      "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/v0.45-reader",
-      "notes": "零号阅读 0.45"
+      "version": "0.46",
+      "code": 46,
+      "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/v0.46-reader/zero-reader.apk",
+      "size": 24346247,
+      "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/v0.46-reader",
+      "notes": "零号阅读 0.46"
     },
     {
       "key": "yiciyuan",
