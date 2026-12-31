@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 12:59",
+  "updated": "2026-12-31 14:21",
   "apps": [
     {
       "key": "zero",
@@ -30,12 +30,12 @@
       "name": "零号异次元",
       "desc": "漫画阅读器 · 书架管理 · 缓存互传",
       "pkg": "com.wsw.cospa.zero",
-      "version": "2.8.64",
-      "code": 207,
-      "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.64/zero-yiciyuan.apk",
+      "version": "2.8.65",
+      "code": 208,
+      "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.65/zero-yiciyuan.apk",
       "size": 22127756,
-      "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.64",
-      "notes": "修复外网日志同步（内置令牌已失效，换成有效的）；漫画设置页的开关改从页面初始化直接挂接，不再依赖页面分发"
+      "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.65",
+      "notes": "修复外网同步（补 GitHub 必需的 User-Agent，HTTP 失败码记日志）；设置页挂载开关加异常保护，不再闪退，报错详情写入日志"
     },
     {
       "key": "mt",
