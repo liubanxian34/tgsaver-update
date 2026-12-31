@@ -1,8 +1,8 @@
 {
-  "version": "2.8.63",
-  "code": 206,
-  "tag": "coex-yiciyuan-2.8.63",
-  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.63/zero-yiciyuan.apk",
-  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.63",
-  "notes": "日志同步修复+日志增强：外网同步失败不再误报成功；同步带上版本号/机型；启动头写明版本；日志保留量加大；封面开关挂载增加诊断日志"
+  "version": "2.8.64",
+  "code": 207,
+  "tag": "coex-yiciyuan-2.8.64",
+  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.64/zero-yiciyuan.apk",
+  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.64",
+  "notes": "修复外网日志同步（内置令牌已失效，换成有效的）；漫画设置页的开关改从页面初始化直接挂接，不再依赖页面分发"
 }
