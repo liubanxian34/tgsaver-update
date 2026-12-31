@@ -1,8 +1,8 @@
 {
-  "version": "2.8.62",
-  "code": 205,
-  "tag": "coex-yiciyuan-2.8.62",
-  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.62/zero-yiciyuan.apk",
-  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.62",
-  "notes": "漫画设置页新增「在书架显示书籍封面」开关：关掉后书架（网格/列表）不再显示书籍封面，只留空白；打开恢复"
+  "version": "2.8.63",
+  "code": 206,
+  "tag": "coex-yiciyuan-2.8.63",
+  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.63/zero-yiciyuan.apk",
+  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.63",
+  "notes": "日志同步修复+日志增强：外网同步失败不再误报成功；同步带上版本号/机型；启动头写明版本；日志保留量加大；封面开关挂载增加诊断日志"
 }
