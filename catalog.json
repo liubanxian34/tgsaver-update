@@ -6,12 +6,12 @@
       "name": "零号",
       "desc": "零号主程序：互通 · 浏览器 · 相册 · 壁纸 · 视频",
       "pkg": "com.tgsaver.app",
-      "version": "0.94",
-      "code": 94,
-      "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/v0.94/app-debug.apk",
-      "size": 9767380,
-      "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/v0.94",
-      "notes": "零号 0.94 · 互通 / 浏览器 / 相册 / 壁纸 / 视频"
+      "version": "0.95",
+      "code": 95,
+      "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/v0.95/app-debug.apk",
+      "size": 9772688,
+      "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/v0.95",
+      "notes": "零号 0.95 · 互通 / 浏览器 / 相册 / 壁纸 / 视频"
     },
     {
       "key": "reader",
