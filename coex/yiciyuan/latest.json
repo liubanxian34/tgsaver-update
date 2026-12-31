@@ -1,8 +1,8 @@
 {
-  "version": "2.8.61",
-  "code": 204,
-  "tag": "coex-yiciyuan-2.8.61",
-  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.61/zero-yiciyuan.apk",
-  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.61",
-  "notes": "1.去掉导入缓存、导出缓存入口；2.内网传输只传输图源，不再传输书架、历史、下载缓存等其他内容"
+  "version": "2.8.62",
+  "code": 205,
+  "tag": "coex-yiciyuan-2.8.62",
+  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.62/zero-yiciyuan.apk",
+  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.62",
+  "notes": "漫画设置页新增「在书架显示书籍封面」开关：关掉后书架（网格/列表）不再显示书籍封面，只留空白；打开恢复"
 }
