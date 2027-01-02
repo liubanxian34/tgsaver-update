@@ -1,8 +1,8 @@
 {
-  "version": "2.8.69",
-  "code": 212,
-  "tag": "coex-yiciyuan-2.8.69",
-  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.69/zero-yiciyuan.apk",
-  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.69",
-  "notes": "本地漫画：修复「添加漫画」选不了文件夹（文件夹勾选框被隐藏），现在可以勾选文件夹（如 Download/异次元）添加到本地"
+  "version": "2.8.70",
+  "code": 213,
+  "tag": "coex-yiciyuan-2.8.70",
+  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.70/zero-yiciyuan.apk",
+  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.70",
+  "notes": "1)本地漫画：选中「书名」文件夹→弹章节列表(子文件夹=章节，按数字自然排序)，点章节直接看；记录并恢复每本书的章节/页码进度；2)阅读缩放：上下滚动阅读时双指捏合调节漫画占屏比例(0.5x~3x，也支持双击切换)，缩放后照常上滑连续看，每次进入重置为铺满屏幕"
 }
