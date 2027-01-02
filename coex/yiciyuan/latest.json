@@ -1,8 +1,8 @@
 {
-  "version": "2.8.68",
-  "code": 211,
-  "tag": "coex-yiciyuan-2.8.68",
-  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.68/zero-yiciyuan.apk",
-  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.68",
-  "notes": "下载管理：修复长按多选底栏「继续下载」按钮被挤出屏幕；断网/中断后不再显示假的「下载完成」，改为标记下载中断，点「继续下载」从已下载的断点续下（失败状态实时落库）"
+  "version": "2.8.69",
+  "code": 212,
+  "tag": "coex-yiciyuan-2.8.69",
+  "apk": "https://github.com/liubanxian34/tgsaver-update/releases/download/coex-yiciyuan-2.8.69/zero-yiciyuan.apk",
+  "page": "https://github.com/liubanxian34/tgsaver-update/releases/tag/coex-yiciyuan-2.8.69",
+  "notes": "本地漫画：修复「添加漫画」选不了文件夹（文件夹勾选框被隐藏），现在可以勾选文件夹（如 Download/异次元）添加到本地"
 }
